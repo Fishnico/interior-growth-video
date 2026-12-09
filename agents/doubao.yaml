@@ -1,0 +1,7 @@
+interface:
+  display_name: "空间生长视频"
+  short_description: "把室内效果图做成毛坯到落地的生长短视频"
+  default_prompt: "使用 $interior-growth-video 帮我把这张效果图做成毛坯到落地的生长视频"
+
+policy:
+  allow_implicit_invocation: true
